@@ -1,0 +1,46 @@
+body{
+    font-family:Arial;
+    background-color:black;
+    color:white;
+    margin-left:10px;
+}
+
+button{
+    cursor:pointer;
+    color:white;
+    border:none;
+    padding-top:10px;
+    padding-bottom:10px;
+
+}
+.js-display,
+.js-div{
+    display:grid;
+    grid-template-columns:200px 150px 100px;
+    column-gap:10px;
+    row-gap:10px;
+    align-items:center;
+
+}
+.js-div{
+    align-items:stretch;
+
+}
+
+div{
+    padding-left:5px;
+}
+
+.js-input,
+.js-date,
+.js-addB,
+.js-deleteB{
+    margin:6px;
+    font-size:15px;
+}
+.js-addB{
+    background-color:green;
+}
+.js-deleteB{
+    background-color:darkred;
+}
